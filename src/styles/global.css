@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+    /* =========================================================
+       NUEVA PALETA INSTITUTIONAL UNERG (Azules y Blancos)
+       ========================================================= */
+
+    /* --- ESCALA DE FONDOS (Limpios y Profesionales) --- */
+    /* Usamos blancos y grises muy sutiles para un look académico y limpio */
+    --bg-base: #FFFFFF;        /* Fondo principal blanco puro */
+    --bg-claro: #F8FAFC;      /* Fondo secundario gris muy suave (para cards, etc.) */
+    --bg-oscuro: #F1F5F9;     /* Fondo terciario un tono más oscuro */
+
+    /* --- ESCALA DE TEXTOS (Contraste Asegurado) --- */
+    /* Invertimos la lógica: textos oscuros sobre fondo claro */
+    --text-base: #1E293B;     /* Texto principal gris muy oscuro (slate-800) */
+    --text-claro: #0F172A;    /* Texto de títulos casi negro (slate-900) */
+    --text-oscuro: #64748B;   /* Texto secundario gris medio (slate-500) */
+
+    /* --- ESCALA DE BORDES (Sutiles y Elegantes) --- */
+    /* Grises claros para delimitar sin ensuciar el diseño */
+    --border-base: #E2E8F0;   /* Borde estándar (slate-200) */
+    --border-claro: #CBD5E1;  /* Borde un poco más fuerte (slate-300) */
+    --border-oscuro: #94A3B8; /* Borde de contraste (slate-400) */
+
+    /* --- ACENTO INSTITUCIONAL (Azul UNERG) --- */
+    /* Un azul vibrante y confiable que representa a la universidad */
+    --color-acento: #0056D2;  /* Azul Real UNERG */
+}
+
+    /* =========================================================
+       CLASES AUXILIARES (Se mantienen idénticas en función)
+       ========================================================= */
+
+    /* CLASES AUXILIARES DE FONDO */
+    .bg-base { background-color: var(--bg-base); }
+    .bg-claro { background-color: var(--bg-claro); }
+    .bg-oscuro { background-color: var(--bg-oscuro); }
+    .bg-acento {background-color: var(--color-acento);}
+
+    /* CLASES AUXILIARES DE TEXTO */
+    .text-base { color: var(--text-base); }
+    .text-claro { color: var(--text-claro); }
+    .text-oscuro { color: var(--text-oscuro); }
+    /* Esta clase ahora pintará el texto del Azul UNERG */
+    .text-acento { color: var(--color-acento); }
+
+    /* CLASES AUXILIARES DE BORDES */
+    .border-base { border-color: var(--border-base); }
+    .border-claro { border-color: var(--border-claro); }
+    .border-oscuro { border-color: var(--border-oscuro); }
+
+    .custom-rounded { border-radius: 4px; }

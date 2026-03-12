@@ -1,0 +1,182 @@
+[
+  {
+    "id": "joropo-recio",
+    "titulo": "Joropo Recio",
+    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
+    "caracteristicas": "lorem",
+    "historia": "lorem",
+    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+    "alt-portada": "portada",
+    "canciones": [
+      { 
+        "titulo": "Destiny",
+        "artista": "NEFFEX", 
+        "youtubeId": "24C8r8JupYY" 
+      },
+      { 
+        "titulo": "Sigo Aquí", 
+        "artista": "Alex Ubago", 
+        "youtubeId": "uHOSfYkd3RI" 
+      },
+      { 
+        "titulo": "Fiesta en Elorza", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "W57H0qA_u4k" 
+      },
+      { 
+        "titulo": "Llanero sí soy llanero", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "q3z_0n_D68c" 
+      },
+      { 
+        "titulo": "La Muerte del Rucio Moro", 
+        "artista": "Reynaldo Armas", 
+        "youtubeId": "v8k9k6hU9tM" 
+      }
+    ]
+  },
+    {
+    "id": "joropo-recio",
+    "titulo": "Joropo Recio",
+    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
+    "caracteristicas": "lorem",
+    "historia": "lorem",
+    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+    "alt-portada": "portada",
+    "canciones": [
+      { 
+        "titulo": "Destiny",
+        "artista": "NEFFEX", 
+        "youtubeId": "24C8r8JupYY" 
+      },
+      { 
+        "titulo": "Sigo Aquí", 
+        "artista": "Alex Ubago", 
+        "youtubeId": "uHOSfYkd3RI" 
+      },
+      { 
+        "titulo": "Fiesta en Elorza", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "W57H0qA_u4k" 
+      },
+      { 
+        "titulo": "Llanero sí soy llanero", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "q3z_0n_D68c" 
+      },
+      { 
+        "titulo": "La Muerte del Rucio Moro", 
+        "artista": "Reynaldo Armas", 
+        "youtubeId": "v8k9k6hU9tM" 
+      }
+    ]
+  },
+  {
+    "id": "joropo-recio",
+    "titulo": "Joropo Recio",
+    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
+    "caracteristicas": "lorem",
+    "historia": "lorem",
+    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+    "alt-portada": "portada",
+    "canciones": [
+      { 
+        "titulo": "Destiny",
+        "artista": "NEFFEX", 
+        "youtubeId": "24C8r8JupYY" 
+      },
+      { 
+        "titulo": "Sigo Aquí", 
+        "artista": "Alex Ubago", 
+        "youtubeId": "uHOSfYkd3RI" 
+      },
+      { 
+        "titulo": "Fiesta en Elorza", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "W57H0qA_u4k" 
+      },
+      { 
+        "titulo": "Llanero sí soy llanero", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "q3z_0n_D68c" 
+      },
+      { 
+        "titulo": "La Muerte del Rucio Moro", 
+        "artista": "Reynaldo Armas", 
+        "youtubeId": "v8k9k6hU9tM" 
+      }
+    ]
+  },
+  {
+    "id": "joropo-recio",
+    "titulo": "Joropo Recio",
+    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
+    "caracteristicas": "lorem",
+    "historia": "lorem",
+    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+    "alt-portada": "portada",
+    "canciones": [
+      { 
+        "titulo": "Destiny",
+        "artista": "NEFFEX", 
+        "youtubeId": "24C8r8JupYY" 
+      },
+      { 
+        "titulo": "Sigo Aquí", 
+        "artista": "Alex Ubago", 
+        "youtubeId": "uHOSfYkd3RI" 
+      },
+      { 
+        "titulo": "Fiesta en Elorza", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "W57H0qA_u4k" 
+      },
+      { 
+        "titulo": "Llanero sí soy llanero", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "q3z_0n_D68c" 
+      },
+      { 
+        "titulo": "La Muerte del Rucio Moro", 
+        "artista": "Reynaldo Armas", 
+        "youtubeId": "v8k9k6hU9tM" 
+      }
+    ]
+  },
+      {
+    "id": "joropo-recio",
+    "titulo": "Joropo Recio",
+    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
+    "caracteristicas": "lorem",
+    "historia": "lorem",
+    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
+    "alt-portada": "portada",
+    "canciones": [
+      { 
+        "titulo": "Destiny",
+        "artista": "NEFFEX", 
+        "youtubeId": "24C8r8JupYY" 
+      },
+      { 
+        "titulo": "Sigo Aquí", 
+        "artista": "Alex Ubago", 
+        "youtubeId": "uHOSfYkd3RI" 
+      },
+      { 
+        "titulo": "Fiesta en Elorza", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "W57H0qA_u4k" 
+      },
+      { 
+        "titulo": "Llanero sí soy llanero", 
+        "artista": "Jorge Guerrero", 
+        "youtubeId": "q3z_0n_D68c" 
+      },
+      { 
+        "titulo": "La Muerte del Rucio Moro", 
+        "artista": "Reynaldo Armas", 
+        "youtubeId": "v8k9k6hU9tM" 
+      }
+    ]
+  }
+]

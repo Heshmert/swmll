@@ -1,0 +1,53 @@
+---
+const { index, titulo, artista, youtubeId } = Astro.props;
+
+// Calculamos el retraso: cada elemento espera 100ms adicionales al anterior
+// Usamos el módulo (%) para que si hay 50 canciones, el delay no sea infinito
+const delay = (index % 10) * 0.1; 
+---
+
+<div 
+  class="track-item-reveal flex items-center justify-between p-5 bg-claro/5 border-2 border-base transition-all group hover:bg-claro/15 hover:border-acento/50"
+  style={`transition-delay: ${delay}s;`}
+>
+    <div class="flex items-center gap-8">
+        <span class="text-oscuro font-mono text-xs opacity-40 group-hover:opacity-100 group-hover:text-acento transition-all font-bold">
+            {String(index + 1).padStart(2, '0')}
+        </span>
+        
+        <div>
+            <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" class="text-[13px] font-black text-claro/90 uppercase hover:text-acento transition-colors block mb-1 tracking-tight">
+                {titulo}
+            </a>
+            <p class="text-[9px] text-oscuro uppercase font-bold tracking-[0.15em] opacity-50 group-hover:opacity-100 transition-opacity">
+                {artista}
+            </p>
+        </div>
+    </div>
+    
+    <button class="play-btn-trigger p-3 text-oscuro opacity-30 group-hover:opacity-100 group-hover:text-acento transition-all duration-300 hover:scale-125" data-id={youtubeId} data-title={titulo} data-artist={artista}>
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+</div>
+
+<style>
+    /* Estado inicial: oculto, abajo a la derecha, pequeño y borroso */
+    .track-item-reveal {
+        opacity: 0;
+        transform: translate(60px, 60px) scale(0.85);
+        filter: blur(10px);
+        /* 1.2s de duración para que el movimiento se aprecie elegante */
+        transition: 
+            opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+            transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: transform, opacity;
+    }
+
+    /* Estado visible: posición original */
+    .track-item-reveal.is-visible {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+        filter: blur(0);
+    }
+</style>

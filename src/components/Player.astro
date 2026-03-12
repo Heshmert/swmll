@@ -1,0 +1,100 @@
+<div id="global-player" class="fixed bottom-0 left-0 w-full bg-oscuro border-t-2 border-base z-50 translate-y-full transition-transform duration-500">
+    <div class="flex items-center h-24 lg:h-28">
+        <div class="w-1/4 h-full bg-black relative overflow-hidden flex items-center border-r border-base">
+            <div id="player-iframe-inside" class="absolute inset-0 w-full h-full scale-150 pointer-events-none"></div>
+        </div>
+
+        <div class="pl-6 w-1/4">
+            <h2 id="p-title" class="text-claro text-sm font-black uppercase truncate">---</h2>
+            <p id="p-artist" class="text-acento text-[9px] font-bold uppercase tracking-widest mt-1">---</p>
+        </div>
+
+        <div class="flex-1 flex justify-center items-center gap-8">
+            <button id="p-prev" class="text-oscuro hover:text-acento font-black text-[10px] uppercase tracking-widest transition-colors">Ant</button>
+            <button id="p-play" class="bg-acento text-oscuro px-10 py-3 font-black text-xs hover:bg-claro transition-colors border-2 border-oscuro active:scale-95">PLAY</button>
+            <button id="p-next" class="text-oscuro hover:text-acento font-black text-[10px] uppercase tracking-widest transition-colors">Sig</button>
+        </div>
+
+        <div class="pr-8 flex items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="text-oscuro text-[8px] font-black uppercase">Vol</span>
+                <input type="range" id="p-vol" min="0" max="100" value="50" class="w-20 accent-acento cursor-pointer">
+            </div>
+            <button id="p-close" class="text-oscuro hover:text-acento font-black text-xl p-2 transition-transform hover:scale-110">✕</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    let player: any = null;
+    let state = { playlist: [], curIdx: -1 };
+
+    // Nodos del DOM
+    const ui = {
+        bar: document.getElementById('global-player'),
+        playBtn: document.getElementById('p-play'),
+        title: document.getElementById('p-title'),
+        artist: document.getElementById('p-artist')
+    };
+
+    // Función unificada para cargar/cambiar canción
+    const updateSong = () => {
+        const song = state.playlist[state.curIdx];
+        if (!song) return;
+
+        ui.title!.innerText = song.title;
+        ui.artist!.innerText = song.artist;
+        ui.bar?.classList.remove('translate-y-full');
+
+        if (!player) {
+            // @ts-ignore
+            player = new YT.Player('player-iframe-inside', {
+                videoId: song.id,
+                playerVars: { autoplay: 1, controls: 0, modestbranding: 1, rel: 0 },
+                events: {
+                    onReady: () => player.loadVideoById(song.id),
+                    onStateChange: (e: any) => {
+                        // @ts-ignore
+                        ui.playBtn!.innerText = e.data === YT.PlayerState.PLAYING ? 'PAUSA' : 'PLAY';
+                    }
+                }
+            });
+        } else {
+            player.loadVideoById(song.id);
+        }
+    };
+
+    // Escuchador Global
+    window.addEventListener('play-song', (e: any) => {
+        state = { playlist: e.detail.list, curIdx: e.detail.index };
+        updateSong();
+    });
+
+    // Eventos Delegados o Directos
+    document.getElementById('p-next')?.addEventListener('click', () => {
+        if (state.curIdx < state.playlist.length - 1) { state.curIdx++; updateSong(); }
+    });
+
+    document.getElementById('p-prev')?.addEventListener('click', () => {
+        if (state.curIdx > 0) { state.curIdx--; updateSong(); }
+    });
+
+    ui.playBtn?.addEventListener('click', () => {
+        // @ts-ignore
+        player?.getPlayerState() === YT.PlayerState.PLAYING ? player.pauseVideo() : player.playVideo();
+    });
+
+    document.getElementById('p-vol')?.addEventListener('input', (e: any) => player?.setVolume(e.target.value));
+
+    document.getElementById('p-close')?.addEventListener('click', () => {
+        player?.pauseVideo();
+        ui.bar?.classList.add('translate-y-full');
+    });
+
+    // Inyección de API YouTube
+    if (!(window as any).YT) {
+        const tag = document.createElement('script');
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(tag);
+    }
+</script>
