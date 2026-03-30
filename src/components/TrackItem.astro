@@ -11,15 +11,15 @@ const delay = (index % 10) * 0.1;
   style={`transition-delay: ${delay}s;`}
 >
     <div class="flex items-center gap-8">
-        <span class="text-oscuro font-mono text-xs opacity-40 group-hover:opacity-100 group-hover:text-acento transition-all font-bold">
+        <span class="text-oscuro font-mono text-xs md:text-xm opacity-40 group-hover:opacity-100 group-hover:text-acento transition-all font-bold">
             {String(index + 1).padStart(2, '0')}
         </span>
         
         <div>
-            <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" class="text-[13px] font-black text-claro/90 uppercase hover:text-acento transition-colors block mb-1 tracking-tight">
+            <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" class="text-xm md:text-xl font-black text-claro/90 uppercase hover:text-acento transition-colors block mb-1 tracking-tight">
                 {titulo}
             </a>
-            <p class="text-[9px] text-oscuro uppercase font-bold tracking-[0.15em] opacity-50 group-hover:opacity-100 transition-opacity">
+            <p class="text-xs md:text-xm text-oscuro uppercase font-bold opacity-50 group-hover:opacity-100 transition-opacity">
                 {artista}
             </p>
         </div>

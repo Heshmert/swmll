@@ -12,7 +12,7 @@ const bannerImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?
     <img src={bannerImg} class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale" alt="" />
     
     <div class="relative z-10 w-full max-w-4xl px-6 text-center">
-      <h1 class="md:text-8xl font-black uppercase tracking-[10px] text-claro mb-12 drop-shadow-xl">
+      <h1 class="text-3xl md:text-8xl font-black uppercase tracking-[10px] text-claro mb-12 drop-shadow-xl">
         Llanera<spam class="text-acento">DB</spam>
       </h1>
       
@@ -21,10 +21,7 @@ const bannerImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?
           type="text" 
           id="main-search"
           placeholder="BUSCAR EN EL DIRECTORIO..." 
-          class="w-full bg-base border-2 border-transparent p-6 pl-16 text-claro text-xs font-black tracking-[0.2em] uppercase 
-                 transition-all duration-300
-                 hover:bg-claro/10 hover:border-base
-                 focus:outline-none focus:bg-claro focus:text-oscuro focus:border-acento
+          class="w-full bg-base border-2 border-transparent p-6 pl-16 text-claro text-xs font-black uppercase 
                  placeholder:text-oscuro"
         />
         <svg class="absolute left-6 top-1/2 -translate-y-1/2 text-acento pointer-events-none transition-colors duration-300 group-focus-within:text-oscuro" 
@@ -36,10 +33,10 @@ const bannerImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?
   </section>
 
   <!-- GRID DE GENEROS MUSICALES -->
-  <section id="gridcategoris" class="max-w-7xl mx-auto px-6 py-24">
+  <section id="gridcategoris" class="max-w-7xl mx-auto px-6 py-16">
     <div class="flex justify-between items-end mb-12 border-b-2 border-base pb-6">
-        <h2 class="text-oscuro text-[10px] font-black uppercase tracking-[0.5em]">Directorio de Categorías</h2>
-        <span class="text-acento font-mono text-[10px] font-bold">RECORDS: {musicaData.length}</span>
+        <h2 class="text-oscuro text-xm md:text-xl font-black uppercase">Directorio de Categorías</h2>
+        <span class="text-acento font-mono text-xs md:text-xm font-bold">RECORDS: {musicaData.length}</span>
     </div>
 
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -68,9 +65,7 @@ const bannerImg = "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?
             (card as HTMLElement).style.display = text.includes(term) ? 'block' : 'none';
         });
     });
-</script>
 
-<script>
   function initGlobalReveal() {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {

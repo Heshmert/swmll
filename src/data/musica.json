@@ -1,12 +1,12 @@
 [
   {
-    "id": "joropo-recio",
-    "titulo": "Joropo Recio",
-    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
-    "caracteristicas": "lorem",
-    "historia": "lorem",
-    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
-    "alt-portada": "portada",
+    "id": "rock-suave",
+    "titulo": "Rock Suave",
+    "descripcion": "",
+    "caracteristicas": "",
+    "historia": "",
+    "portada": "https://images.pexels.com/photos/32147340/pexels-photo-32147340.jpeg",
+    "alt-portada": "Rock Suave",
     "canciones": [
       { 
         "titulo": "Destiny",
@@ -14,168 +14,76 @@
         "youtubeId": "24C8r8JupYY" 
       },
       { 
-        "titulo": "Sigo Aquí", 
-        "artista": "Alex Ubago", 
-        "youtubeId": "uHOSfYkd3RI" 
+        "titulo": "Catfish",
+        "artista": "Bryce Savage", 
+        "youtubeId": "9H4jI_kMdQ8" 
       },
       { 
-        "titulo": "Fiesta en Elorza", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "W57H0qA_u4k" 
+        "titulo": "Broken",
+        "artista": "Bryce Savage", 
+        "youtubeId": "3uOp02vLpbs" 
       },
       { 
-        "titulo": "Llanero sí soy llanero", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "q3z_0n_D68c" 
-      },
-      { 
-        "titulo": "La Muerte del Rucio Moro", 
-        "artista": "Reynaldo Armas", 
-        "youtubeId": "v8k9k6hU9tM" 
-      }
-    ]
-  },
-    {
-    "id": "joropo-recio",
-    "titulo": "Joropo Recio",
-    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
-    "caracteristicas": "lorem",
-    "historia": "lorem",
-    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
-    "alt-portada": "portada",
-    "canciones": [
-      { 
-        "titulo": "Destiny",
-        "artista": "NEFFEX", 
-        "youtubeId": "24C8r8JupYY" 
-      },
-      { 
-        "titulo": "Sigo Aquí", 
-        "artista": "Alex Ubago", 
-        "youtubeId": "uHOSfYkd3RI" 
-      },
-      { 
-        "titulo": "Fiesta en Elorza", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "W57H0qA_u4k" 
-      },
-      { 
-        "titulo": "Llanero sí soy llanero", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "q3z_0n_D68c" 
-      },
-      { 
-        "titulo": "La Muerte del Rucio Moro", 
-        "artista": "Reynaldo Armas", 
-        "youtubeId": "v8k9k6hU9tM" 
+        "titulo": "Casi Fuiste Todo",
+        "artista": "Instincktt", 
+        "youtubeId": "uMJbdZNQk98" 
       }
     ]
   },
   {
-    "id": "joropo-recio",
-    "titulo": "Joropo Recio",
-    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
-    "caracteristicas": "lorem",
-    "historia": "lorem",
-    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
-    "alt-portada": "portada",
+    "id": "pop",
+    "titulo": "Pop",
+    "descripcion": "",
+    "caracteristicas": "",
+    "historia": "",
+    "portada": "https://images.pexels.com/photos/26953558/pexels-photo-26953558.jpeg",
+    "alt-portada": "Pop",
     "canciones": [
       { 
-        "titulo": "Destiny",
-        "artista": "NEFFEX", 
-        "youtubeId": "24C8r8JupYY" 
-      },
-      { 
-        "titulo": "Sigo Aquí", 
+        "titulo": "Sigo Aqui",
         "artista": "Alex Ubago", 
         "youtubeId": "uHOSfYkd3RI" 
       },
       { 
-        "titulo": "Fiesta en Elorza", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "W57H0qA_u4k" 
+        "titulo": "Siete Mares",
+        "artista": "Alex Ubago", 
+        "youtubeId": "E3svOwUEPhA" 
       },
       { 
-        "titulo": "Llanero sí soy llanero", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "q3z_0n_D68c" 
+        "titulo": "Aquí Me Tienes",
+        "artista": "Miki Martz", 
+        "youtubeId": "fNNzCETwMM8" 
       },
       { 
-        "titulo": "La Muerte del Rucio Moro", 
-        "artista": "Reynaldo Armas", 
-        "youtubeId": "v8k9k6hU9tM" 
+        "titulo": "Humanos a Marte",
+        "artista": "Chayanne", 
+        "youtubeId": "ywfb8EYbmCI" 
       }
     ]
   },
   {
-    "id": "joropo-recio",
-    "titulo": "Joropo Recio",
-    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
-    "caracteristicas": "lorem",
-    "historia": "lorem",
-    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
-    "alt-portada": "portada",
+    "id": "musicales",
+    "titulo": "Musicales",
+    "descripcion": "",
+    "caracteristicas": "",
+    "historia": "",
+    "portada": "https://images.pexels.com/photos/30818639/pexels-photo-30818639.jpeg",
+    "alt-portada": "musicales",
     "canciones": [
       { 
-        "titulo": "Destiny",
-        "artista": "NEFFEX", 
-        "youtubeId": "24C8r8JupYY" 
+        "titulo": "No Stop",
+        "artista": "Hamilton", 
+        "youtubeId": "vYbdQAeO0vo" 
       },
       { 
-        "titulo": "Sigo Aquí", 
-        "artista": "Alex Ubago", 
-        "youtubeId": "uHOSfYkd3RI" 
+        "titulo": "WOULD YOU FALL IN LOVE WITH ME AGAIN",
+        "artista": "EPIC: The Musical", 
+        "youtubeId": "JTpkvEpqgNE" 
       },
       { 
-        "titulo": "Fiesta en Elorza", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "W57H0qA_u4k" 
-      },
-      { 
-        "titulo": "Llanero sí soy llanero", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "q3z_0n_D68c" 
-      },
-      { 
-        "titulo": "La Muerte del Rucio Moro", 
-        "artista": "Reynaldo Armas", 
-        "youtubeId": "v8k9k6hU9tM" 
-      }
-    ]
-  },
-      {
-    "id": "joropo-recio",
-    "titulo": "Joropo Recio",
-    "descripcion": "Lo mejor del zapateo y la cuerda llanera para probar el sistema.",
-    "caracteristicas": "lorem",
-    "historia": "lorem",
-    "portada": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1000&auto=format&fit=crop",
-    "alt-portada": "portada",
-    "canciones": [
-      { 
-        "titulo": "Destiny",
-        "artista": "NEFFEX", 
-        "youtubeId": "24C8r8JupYY" 
-      },
-      { 
-        "titulo": "Sigo Aquí", 
-        "artista": "Alex Ubago", 
-        "youtubeId": "uHOSfYkd3RI" 
-      },
-      { 
-        "titulo": "Fiesta en Elorza", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "W57H0qA_u4k" 
-      },
-      { 
-        "titulo": "Llanero sí soy llanero", 
-        "artista": "Jorge Guerrero", 
-        "youtubeId": "q3z_0n_D68c" 
-      },
-      { 
-        "titulo": "La Muerte del Rucio Moro", 
-        "artista": "Reynaldo Armas", 
-        "youtubeId": "v8k9k6hU9tM" 
+        "titulo": "Aquí Me Tienes",
+        "artista": "EPIC: The Musical", 
+        "youtubeId": "qAQSm_aIIWc" 
       }
     ]
   }
